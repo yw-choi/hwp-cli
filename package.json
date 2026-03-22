@@ -1,0 +1,20 @@
+{
+  "name": "hwp-cli-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "CLI tool and MCP server for reading/writing HWP/HWPX files",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -b",
+    "lint": "eslint packages/*/src/**/*.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "vitest": "^2.1.9"
+  }
+}

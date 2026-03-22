@@ -1,0 +1,24 @@
+{
+  "name": "@hwp-cli/cli",
+  "version": "0.1.0",
+  "description": "CLI interface for reading/writing HWP/HWPX files",
+  "type": "module",
+  "bin": {
+    "hwp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format esm",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@hwp-cli/core": "workspace:*",
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
